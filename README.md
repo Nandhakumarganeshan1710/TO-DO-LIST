@@ -5,7 +5,7 @@
 ## Student Details
 
 - **Name:** NANDHAKUMAR G
-- **Register Number:** YOUR REGISTER NUMBER
+- **Register Number:**212225040272
 - **Department:** Computer Science and Engineering
 - **College:** Saveetha Engineering College
 
